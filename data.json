@@ -77,18 +77,28 @@
     },
     "思维实验室第120期《思维实验室3周年漫谈》": {
       "keep_raw_date": true,
-      "cat": "online"
+      "cat": "online",
+      "poster": "shot_ximalaya_siweishiyanshi.jpg",
+      "page_link": "https://www.ximalaya.com/album/124425775"
     },
     "中英文共读《论语》第14次：公冶长第五（5.11–5.19）": {
-      "keep_raw_date": true
+      "keep_raw_date": true,
+      "poster": "shot_ximalaya_lunyu.jpg",
+      "page_link": "https://www.ximalaya.com/album/127924612"
     },
     "中英文读一行禅师《如何放松》（喜马拉雅日更）": {
-      "cat": "media"
+      "cat": "media",
+      "poster": "shot_ximalaya_ruhefangsong.jpg",
+      "page_link": "https://www.ximalaya.com/album/81013565"
     },
     "《异乡故人》作者刘宗坤湾区读者见面会（三场）": {
       "keep_raw_date": true,
       "cat": "offline",
       "location": "旧金山湾区"
+    },
+    "中英文weekly book club": {
+      "poster": "shot_dmv_bookclub.jpg",
+      "page_link": "https://dannishen60.github.io/dmv-book-club/"
     }
   },
   "seen": {
@@ -171,7 +181,9 @@
       "desc": "书友招募，每周看书、聊天。正在读《Four Thousand Weeks 四千周》，预计本周读完，假期开启新书；下一本还没定，欢迎推荐书单（小说也欢迎）。读书会网页：https://dannishen60.github.io/dmv-book-club/",
       "joinLink": "https://chat.whatsapp.com/Fii9JepQy2E9MAOYkz4rN9",
       "joinLabel": "参与详情 · 群内英文交流",
-      "contact": "组织者：Danni Shen · 微信 danni0125, 小红书和公众号均可"
+      "contact": "组织者：Danni Shen · 微信 danni0125, 小红书和公众号均可",
+      "poster": "shot_dmv_bookclub.jpg",
+      "pageLink": "https://dannishen60.github.io/dmv-book-club/"
     },
     {
       "cat": "offline",
@@ -576,7 +588,9 @@
       "joinLabel": "参与详情 · 腾讯会议 514-969-158",
       "contact": "组织者：苏曦 · 微信: xiricksu",
       "start": "2026-12-12",
-      "end": "2026-12-12"
+      "end": "2026-12-12",
+      "poster": "shot_ximalaya_siweishiyanshi.jpg",
+      "pageLink": "https://www.ximalaya.com/album/124425775"
     },
     {
       "cat": "book",
@@ -591,7 +605,9 @@
       "joinLabel": "参与详情",
       "contact": "组织者：苏曦 · 微信: xiricksu",
       "start": "2026-12-04",
-      "end": "2026-12-04"
+      "end": "2026-12-04",
+      "poster": "shot_ximalaya_lunyu.jpg",
+      "pageLink": "https://www.ximalaya.com/album/127924612"
     },
     {
       "cat": "media",
@@ -602,7 +618,9 @@
         "喜马拉雅：苏曦大哥"
       ],
       "desc": "喜马拉雅日更节目：中英文读一行禅师《如何放松》（How to Relax）。另有两个周更：中英文共读《论语》、“思维实验室”分享会录音",
-      "contact": "组织者：苏曦 · 微信: xiricksu"
+      "contact": "组织者：苏曦 · 微信: xiricksu",
+      "poster": "shot_ximalaya_ruhefangsong.jpg",
+      "pageLink": "https://www.ximalaya.com/album/81013565"
     },
     {
       "cat": "offline",

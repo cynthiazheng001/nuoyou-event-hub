@@ -161,6 +161,7 @@ def main():
         if ov.get("location"): ev["location"] = ov["location"]
         poster = (prev or {}).get("poster") or ov.get("poster")
         if poster and os.path.exists(os.path.join("posters", poster)): ev["poster"] = poster
+        if ov.get("page_link"): ev["pageLink"] = ov["page_link"]   # card image is a page screenshot; clicking opens the page
         events.append(ev)
         seen.setdefault(title, TODAY.isoformat())
 

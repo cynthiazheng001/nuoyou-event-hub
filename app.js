@@ -74,7 +74,16 @@ function makeEventCard(ev) {
   if (ev.thumb) {
     const img = document.createElement("img");
     img.className = "poster-thumb"; img.src = ev.thumb; img.alt = ev.title + " 海报"; img.loading = "lazy";
-    card.appendChild(img);
+    if (ev.pageLink) {
+      img.classList.add("page-shot"); img.alt = ev.title + " 页面截图";
+      const link = document.createElement("a");
+      link.className = "page-shot-link"; link.href = ev.pageLink; link.target = "_blank"; link.rel = "noopener";
+      link.appendChild(img);
+      link.appendChild(el("span", "page-shot-caption", "页面截图 · 点击打开原页面"));
+      card.appendChild(link);
+    } else {
+      card.appendChild(img);
+    }
   }
   card.appendChild(el("p", "desc", ev.desc));
   const actions = el("div", "actions");
