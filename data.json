@@ -63,6 +63,32 @@
     },
     "Assertive Communication Club": {
       "cat": "workshop"
+    },
+    "年终述职公开课": {
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "keep_raw_date": true,
+      "cat": "workshop",
+      "poster": "nuoyou_weihua_poster.jpg"
+    },
+    "京都归来：北美分享局 & 金继开箱": {
+      "keep_raw_date": true,
+      "cat": "online"
+    },
+    "思维实验室第120期《思维实验室3周年漫谈》": {
+      "keep_raw_date": true,
+      "cat": "online"
+    },
+    "中英文共读《论语》第14次：公冶长第五（5.11–5.19）": {
+      "keep_raw_date": true
+    },
+    "中英文读一行禅师《如何放松》（喜马拉雅日更）": {
+      "cat": "media"
+    },
+    "《异乡故人》作者刘宗坤湾区读者见面会（三场）": {
+      "keep_raw_date": true,
+      "cat": "offline",
+      "location": "旧金山湾区"
     }
   },
   "seen": {
