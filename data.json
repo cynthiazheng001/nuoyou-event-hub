@@ -40,8 +40,11 @@
       "keep_raw_date": true
     },
     "北美女性健康与体能运动群：30–60天引体向上挑战": {
-      "poster": "nvxingtineng.jpg",
-      "cat": "good"
+      "poster": "nvxingtineng_qr.jpg",
+      "cat": "good",
+      "meta_extra": [
+        "群二维码 12/8 前有效"
+      ]
     },
     "正念念书会《Stillness Speaks》": {
       "poster": "niannianshu.jpg",
@@ -466,11 +469,12 @@
       "title": "北美女性健康与体能运动群：30–60天引体向上挑战",
       "meta": [
         "长期（引体向上挑战 30–60 天）",
-        "线上"
+        "线上",
+        "群二维码 12/8 前有效"
       ],
       "desc": "秋冬组团训练、互相鼓励。近期发起30–60天运动挑战：引体向上、倒立、Calisthenics（徒手健身）。零基础也欢迎，训练打卡、经验分享，争取完成人生第一个引体向上、第一个自由倒立",
-      "contact": "组织者：飞雪、Lingling（发帖：爱运动的mermaid） · 微信群（群二维码见诺友北美群 11/1 消息）",
-      "poster": "nvxingtineng.jpg"
+      "contact": "组织者：飞雪、Lingling（发帖：爱运动的mermaid） · 微信群：扫海报下方二维码入群（12/8 前有效）",
+      "poster": "nvxingtineng_qr.jpg"
     },
     {
       "cat": "workshop",
